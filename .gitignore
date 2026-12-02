@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+
+# Agent tooling state
+.claude-flow/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Experiment outputs / weights / telemetry (kept out of git by default)
+runs/
+outputs/
+checkpoints/
+*.ckpt
+*.safetensors
+wandb/
